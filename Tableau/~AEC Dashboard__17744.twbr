@@ -1,0 +1,2564 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0514.2217                               -->
+<workbook original-version='18.1' source-build='2025.2.0 (20252.25.0514.2217)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='election_results.csv+ (Multiple Connections)' inline='true' name='federated.18q49xk0lq92st17pich6043qfim' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='election_results' name='textscan.14ub49618efuix129akyl187ngon'>
+            <connection class='textscan' directory='C:/Users/yoga/Desktop/AEC/Data From AEC' filename='election_results.csv' password='' server='' />
+          </named-connection>
+          <named-connection caption='party_summary_clean' name='textscan.0kxeurj08bd0qa10ld3nb1kwio58'>
+            <connection class='textscan' directory='C:/Users/yoga/Desktop/AEC/Data From AEC' filename='party_summary_clean.csv' password='' server='' />
+          </named-connection>
+          <named-connection caption='dominant_party_state' name='textscan.0xwov7c10zr0ek18f8kv31pkhu7v'>
+            <connection class='textscan' cleaning='yes' compat='no' csvFile='C:/Users/yoga/Desktop/AEC/Data From AEC/dominant_party_state.csv' dataRefreshTime='' directory='C:/Users/yoga/Desktop/AEC/Data From AEC' filename='C:/Users/yoga/AppData/Local/Temp/TableauTemp/0lr4s9r0gcg4oo19i4wty1cjxlxc/dominant_party_state.csv.xlsx' interpretationMode='8' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation type='collection'>
+          <relation connection='textscan.14ub49618efuix129akyl187ngon' name='election_results.csv' table='[C:\Users\yoga\Desktop\AEC\Data From AEC\election_results#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+              <column datatype='integer' name='division_id' ordinal='0' />
+              <column datatype='string' name='division_name' ordinal='1' />
+              <column datatype='string' name='state' ordinal='2' />
+              <column datatype='integer' name='candidate_id' ordinal='3' />
+              <column datatype='string' name='candidate_name' ordinal='4' />
+              <column datatype='string' name='party_name' ordinal='5' />
+              <column datatype='string' name='party_abbr' ordinal='6' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0kxeurj08bd0qa10ld3nb1kwio58' name='party_summary_clean.csv' table='[C:\Users\yoga\Desktop\AEC\Data From AEC\party_summary_clean#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+              <column datatype='string' name='party_name' ordinal='0' />
+              <column datatype='integer' name='NSW' ordinal='1' />
+              <column datatype='integer' name='VIC' ordinal='2' />
+              <column datatype='integer' name='QLD' ordinal='3' />
+              <column datatype='integer' name='WA' ordinal='4' />
+              <column datatype='integer' name='SA' ordinal='5' />
+              <column datatype='integer' name='TAS' ordinal='6' />
+              <column datatype='integer' name='ACT' ordinal='7' />
+              <column datatype='integer' name='NT' ordinal='8' />
+              <column datatype='integer' name='seats_won' ordinal='9' />
+              <column datatype='integer' name='last_election' ordinal='10' />
+            </columns>
+          </relation>
+        </relation>
+        <cols>
+          <map key='[ACT]' value='[party_summary_clean.csv].[ACT]' />
+          <map key='[NSW]' value='[party_summary_clean.csv].[NSW]' />
+          <map key='[NT]' value='[party_summary_clean.csv].[NT]' />
+          <map key='[QLD]' value='[party_summary_clean.csv].[QLD]' />
+          <map key='[SA]' value='[party_summary_clean.csv].[SA]' />
+          <map key='[TAS]' value='[party_summary_clean.csv].[TAS]' />
+          <map key='[VIC]' value='[party_summary_clean.csv].[VIC]' />
+          <map key='[WA]' value='[party_summary_clean.csv].[WA]' />
+          <map key='[candidate_id]' value='[election_results.csv].[candidate_id]' />
+          <map key='[candidate_name]' value='[election_results.csv].[candidate_name]' />
+          <map key='[division_id]' value='[election_results.csv].[division_id]' />
+          <map key='[division_name]' value='[election_results.csv].[division_name]' />
+          <map key='[last_election]' value='[party_summary_clean.csv].[last_election]' />
+          <map key='[party_abbr]' value='[election_results.csv].[party_abbr]' />
+          <map key='[party_name (party_summary_clean.csv)]' value='[party_summary_clean.csv].[party_name]' />
+          <map key='[party_name]' value='[election_results.csv].[party_name]' />
+          <map key='[seats_won]' value='[party_summary_clean.csv].[seats_won]' />
+          <map key='[state]' value='[election_results.csv].[state]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[election_results.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AU&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[party_summary_clean.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AU&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>division_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[division_id]</local-name>
+            <parent-name>[election_results.csv]</parent-name>
+            <remote-alias>division_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>division_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[division_name]</local-name>
+            <parent-name>[election_results.csv]</parent-name>
+            <remote-alias>division_name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>state</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[state]</local-name>
+            <parent-name>[election_results.csv]</parent-name>
+            <remote-alias>state</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>candidate_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[candidate_id]</local-name>
+            <parent-name>[election_results.csv]</parent-name>
+            <remote-alias>candidate_id</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>candidate_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[candidate_name]</local-name>
+            <parent-name>[election_results.csv]</parent-name>
+            <remote-alias>candidate_name</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>party_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[party_name]</local-name>
+            <parent-name>[election_results.csv]</parent-name>
+            <remote-alias>party_name</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>party_abbr</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[party_abbr]</local-name>
+            <parent-name>[election_results.csv]</parent-name>
+            <remote-alias>party_abbr</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>party_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[party_name (party_summary_clean.csv)]</local-name>
+            <parent-name>[party_summary_clean.csv]</parent-name>
+            <remote-alias>party_name</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>NSW</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[NSW]</local-name>
+            <parent-name>[party_summary_clean.csv]</parent-name>
+            <remote-alias>NSW</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>VIC</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[VIC]</local-name>
+            <parent-name>[party_summary_clean.csv]</parent-name>
+            <remote-alias>VIC</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>QLD</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[QLD]</local-name>
+            <parent-name>[party_summary_clean.csv]</parent-name>
+            <remote-alias>QLD</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>WA</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[WA]</local-name>
+            <parent-name>[party_summary_clean.csv]</parent-name>
+            <remote-alias>WA</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SA</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[SA]</local-name>
+            <parent-name>[party_summary_clean.csv]</parent-name>
+            <remote-alias>SA</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TAS</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[TAS]</local-name>
+            <parent-name>[party_summary_clean.csv]</parent-name>
+            <remote-alias>TAS</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ACT</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ACT]</local-name>
+            <parent-name>[party_summary_clean.csv]</parent-name>
+            <remote-alias>ACT</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>NT</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[NT]</local-name>
+            <parent-name>[party_summary_clean.csv]</parent-name>
+            <remote-alias>NT</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>seats_won</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[seats_won]</local-name>
+            <parent-name>[party_summary_clean.csv]</parent-name>
+            <remote-alias>seats_won</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>last_election</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[last_election]</local-name>
+            <parent-name>[party_summary_clean.csv]</parent-name>
+            <remote-alias>last_election</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Majority Status' datatype='string' name='[Calculation_133982150322446336]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF { FIXED : COUNT([division_id]) } &gt;= 76 &#13;&#10;THEN &quot;Majority Government&quot;&#13;&#10;ELSE &quot;Hung Parliament&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Dominance' datatype='integer' name='[Calculation_133982150323621889]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='RANK_UNIQUE(COUNT([division_id]))'>
+          <table-calc ordering-type='Rows' />
+        </calculation>
+      </column>
+      <column caption='Max Seats in State' datatype='integer' name='[Calculation_234187242214739971]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='{ FIXED [state], [party_name] : COUNT([division_id]) }' />
+      </column>
+      <column caption='Rank in State' datatype='integer' name='[Calculation_234187242215018500]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='RANK_DENSE(SUM([Calculation_234187242214739971]))'>
+          <table-calc ordering-type='Rows' />
+        </calculation>
+      </column>
+      <column caption='Seat Change' datatype='integer' name='[Calculation_234187242228523014]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([seats_won]) - SUM([last_election])' />
+      </column>
+      <column caption='Leading Party' datatype='string' name='[Calculation_451767400290103296]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='[party_name] +  (&quot; + STR([Seats]) + &quot;)' />
+      </column>
+      <column caption='election_results.csv' datatype='table' name='[__tableau_internal_object_id__].[election_results.csv_80190F7CC1F74BCC883558326A7291DA]' role='measure' type='quantitative' />
+      <column caption='party_summary_clean.csv' datatype='table' name='[__tableau_internal_object_id__].[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]' role='measure' type='quantitative' />
+      <column caption='Candidate Id' datatype='integer' name='[candidate_id]' role='dimension' type='ordinal' />
+      <column caption='Candidate Name' datatype='string' name='[candidate_name]' role='dimension' type='nominal' />
+      <column caption='Division Id' datatype='integer' name='[division_id]' role='dimension' type='ordinal' />
+      <column caption='Division Name' datatype='string' name='[division_name]' role='dimension' type='nominal' />
+      <column caption='Last Election' datatype='integer' name='[last_election]' role='measure' type='quantitative' />
+      <column caption='Party Abbr' datatype='string' name='[party_abbr]' role='dimension' type='nominal' />
+      <column caption='Party Name (Party Summary Clean.Csv)' datatype='string' name='[party_name (party_summary_clean.csv)]' role='dimension' type='nominal' />
+      <column caption='Party Name' datatype='string' name='[party_name]' role='dimension' type='nominal' />
+      <column caption='Seats Won' datatype='integer' name='[seats_won]' role='measure' type='quantitative' />
+      <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column-instance column='[party_name (party_summary_clean.csv)]' derivation='None' name='[none:party_name (party_summary_clean.csv):nk]' pivot='key' type='nominal' />
+      <column-instance column='[party_name]' derivation='None' name='[none:party_name:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/yoga/AppData/Local/Temp/TableauTemp/#TableauTemp_0w74tgx0oaopfx1ftyks011thgc1.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='04/20/2026 12:43:46 AM' username='tableau_internal_user'>
+          <relation type='collection'>
+            <relation name='election_results.csv_80190F7CC1F74BCC883558326A7291DA' table='[Extract].[election_results.csv_80190F7CC1F74BCC883558326A7291DA]' type='table' />
+            <relation name='party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604' table='[Extract].[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]' type='table' />
+          </relation>
+          <cols>
+            <map key='[ACT]' value='[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604].[ACT]' />
+            <map key='[NSW]' value='[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604].[NSW]' />
+            <map key='[NT]' value='[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604].[NT]' />
+            <map key='[QLD]' value='[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604].[QLD]' />
+            <map key='[SA]' value='[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604].[SA]' />
+            <map key='[TAS]' value='[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604].[TAS]' />
+            <map key='[VIC]' value='[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604].[VIC]' />
+            <map key='[WA]' value='[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604].[WA]' />
+            <map key='[candidate_id]' value='[election_results.csv_80190F7CC1F74BCC883558326A7291DA].[candidate_id]' />
+            <map key='[candidate_name]' value='[election_results.csv_80190F7CC1F74BCC883558326A7291DA].[candidate_name]' />
+            <map key='[division_id]' value='[election_results.csv_80190F7CC1F74BCC883558326A7291DA].[division_id]' />
+            <map key='[division_name]' value='[election_results.csv_80190F7CC1F74BCC883558326A7291DA].[division_name]' />
+            <map key='[last_election]' value='[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604].[last_election]' />
+            <map key='[party_abbr]' value='[election_results.csv_80190F7CC1F74BCC883558326A7291DA].[party_abbr]' />
+            <map key='[party_name (party_summary_clean.csv)]' value='[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604].[party_name]' />
+            <map key='[party_name]' value='[election_results.csv_80190F7CC1F74BCC883558326A7291DA].[party_name]' />
+            <map key='[seats_won]' value='[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604].[seats_won]' />
+            <map key='[state]' value='[election_results.csv_80190F7CC1F74BCC883558326A7291DA].[state]' />
+          </cols>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>division_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[division_id]</local-name>
+              <parent-name>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</parent-name>
+              <remote-alias>division_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>election_results.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>150</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>division_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[division_name]</local-name>
+              <parent-name>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</parent-name>
+              <remote-alias>division_name</remote-alias>
+              <ordinal>1</ordinal>
+              <family>election_results.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>150</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>state</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[state]</local-name>
+              <parent-name>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</parent-name>
+              <remote-alias>state</remote-alias>
+              <ordinal>2</ordinal>
+              <family>election_results.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>candidate_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[candidate_id]</local-name>
+              <parent-name>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</parent-name>
+              <remote-alias>candidate_id</remote-alias>
+              <ordinal>3</ordinal>
+              <family>election_results.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>150</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>candidate_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[candidate_name]</local-name>
+              <parent-name>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</parent-name>
+              <remote-alias>candidate_name</remote-alias>
+              <ordinal>4</ordinal>
+              <family>election_results.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>150</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>party_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[party_name]</local-name>
+              <parent-name>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</parent-name>
+              <remote-alias>party_name</remote-alias>
+              <ordinal>5</ordinal>
+              <family>election_results.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>party_abbr</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[party_abbr]</local-name>
+              <parent-name>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</parent-name>
+              <remote-alias>party_abbr</remote-alias>
+              <ordinal>6</ordinal>
+              <family>election_results.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[election_results.csv_80190F7CC1F74BCC883558326A7291DA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>party_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[party_name (party_summary_clean.csv)]</local-name>
+              <parent-name>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</parent-name>
+              <remote-alias>party_name</remote-alias>
+              <ordinal>7</ordinal>
+              <family>party_summary_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>28</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>NSW</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[NSW]</local-name>
+              <parent-name>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</parent-name>
+              <remote-alias>NSW</remote-alias>
+              <ordinal>8</ordinal>
+              <family>party_summary_clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>VIC</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[VIC]</local-name>
+              <parent-name>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</parent-name>
+              <remote-alias>VIC</remote-alias>
+              <ordinal>9</ordinal>
+              <family>party_summary_clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>QLD</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[QLD]</local-name>
+              <parent-name>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</parent-name>
+              <remote-alias>QLD</remote-alias>
+              <ordinal>10</ordinal>
+              <family>party_summary_clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>WA</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[WA]</local-name>
+              <parent-name>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</parent-name>
+              <remote-alias>WA</remote-alias>
+              <ordinal>11</ordinal>
+              <family>party_summary_clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>SA</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[SA]</local-name>
+              <parent-name>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</parent-name>
+              <remote-alias>SA</remote-alias>
+              <ordinal>12</ordinal>
+              <family>party_summary_clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>TAS</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[TAS]</local-name>
+              <parent-name>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</parent-name>
+              <remote-alias>TAS</remote-alias>
+              <ordinal>13</ordinal>
+              <family>party_summary_clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ACT</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[ACT]</local-name>
+              <parent-name>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</parent-name>
+              <remote-alias>ACT</remote-alias>
+              <ordinal>14</ordinal>
+              <family>party_summary_clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>NT</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[NT]</local-name>
+              <parent-name>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</parent-name>
+              <remote-alias>NT</remote-alias>
+              <ordinal>15</ordinal>
+              <family>party_summary_clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>seats_won</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[seats_won]</local-name>
+              <parent-name>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</parent-name>
+              <remote-alias>seats_won</remote-alias>
+              <ordinal>16</ordinal>
+              <family>party_summary_clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>last_election</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[last_election]</local-name>
+              <parent-name>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</parent-name>
+              <remote-alias>last_election</remote-alias>
+              <ordinal>17</ordinal>
+              <family>party_summary_clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:party_name:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Liberal&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Liberal National Party of Queensland&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;The Greens&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;Centre Alliance&quot;</bucket>
+            </map>
+            <map to='#9c755f'>
+              <bucket>&quot;Katter&apos;s Australian Party (KAP)&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;The Nationals&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Australian Labor Party&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#ff9da7'>
+              <bucket>&quot;Independent&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:party_name (party_summary_clean.csv):nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;FUSION | Planet Rescue | Whistleblower Protection | Innovation&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Animal Justice Party&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Liberal&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Liberal National Party of Queensland&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Shooters, Fishers and Farmers Party&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;The Greens&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;Centre Alliance&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Indigenous - Aboriginal Party of Australia&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Gerard Rennick People First&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Too close to attribute&quot;</bucket>
+            </map>
+            <map to='#9c755f'>
+              <bucket>&quot;Katter&apos;s Australian Party (KAP)&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Non Affiliated&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Australian Christians&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Socialist Alliance&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Country Liberal Party (NT)&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Trumpet of Patriots&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;The Nationals&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Legalise Cannabis Australia&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Libertarian Party&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Pauline Hanson&apos;s One Nation&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Australian Labor Party&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Health Environment Accountability Rights Transparency (HEART)&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Family First Party Australia&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Victorian Socialists&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Australian Citizens Party&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;The Great Australian Party&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Independent&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Australian Democrats&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Australia&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='election_results.csv' id='election_results.csv_80190F7CC1F74BCC883558326A7291DA'>
+            <properties context=''>
+              <relation connection='textscan.14ub49618efuix129akyl187ngon' name='election_results.csv' table='[C:\Users\yoga\Desktop\AEC\Data From AEC\election_results#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+                  <column datatype='integer' name='division_id' ordinal='0' />
+                  <column datatype='string' name='division_name' ordinal='1' />
+                  <column datatype='string' name='state' ordinal='2' />
+                  <column datatype='integer' name='candidate_id' ordinal='3' />
+                  <column datatype='string' name='candidate_name' ordinal='4' />
+                  <column datatype='string' name='party_name' ordinal='5' />
+                  <column datatype='string' name='party_abbr' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='election_results.csv_80190F7CC1F74BCC883558326A7291DA' table='[Extract].[election_results.csv_80190F7CC1F74BCC883558326A7291DA]' type='table' />
+            </properties>
+          </object>
+          <object caption='party_summary_clean.csv' id='party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604'>
+            <properties context=''>
+              <relation connection='textscan.0kxeurj08bd0qa10ld3nb1kwio58' name='party_summary_clean.csv' table='[C:\Users\yoga\Desktop\AEC\Data From AEC\party_summary_clean#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+                  <column datatype='string' name='party_name' ordinal='0' />
+                  <column datatype='integer' name='NSW' ordinal='1' />
+                  <column datatype='integer' name='VIC' ordinal='2' />
+                  <column datatype='integer' name='QLD' ordinal='3' />
+                  <column datatype='integer' name='WA' ordinal='4' />
+                  <column datatype='integer' name='SA' ordinal='5' />
+                  <column datatype='integer' name='TAS' ordinal='6' />
+                  <column datatype='integer' name='ACT' ordinal='7' />
+                  <column datatype='integer' name='NT' ordinal='8' />
+                  <column datatype='integer' name='seats_won' ordinal='9' />
+                  <column datatype='integer' name='last_election' ordinal='10' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604' table='[Extract].[party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604]' type='table' />
+            </properties>
+          </object>
+        </objects>
+        <relationships>
+          <relationship>
+            <expression op='='>
+              <expression op='[party_name]' />
+              <expression op='[party_name (party_summary_clean.csv)]' />
+            </expression>
+            <first-end-point object-id='election_results.csv_80190F7CC1F74BCC883558326A7291DA' />
+            <second-end-point object-id='party_summary_clean.csv_56C5954A3CA44BCE8617FAAD11F03604' />
+          </relationship>
+        </relationships>
+      </object-graph>
+    </datasource>
+    <datasource caption='dominant_party_state' inline='true' name='federated.1j5b6zm1nav7vh110hzsr1dew07s' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='dominant_party_state' name='textscan.0t4fj5u0fjjans1e0scza0r1f1xw'>
+            <connection class='textscan' directory='C:/Users/yoga/Desktop/AEC/Data From AEC' filename='dominant_party_state.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0t4fj5u0fjjans1e0scza0r1f1xw' name='dominant_party_state.csv' table='[dominant_party_state#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+            <column datatype='string' name='state' ordinal='0' />
+            <column datatype='string' name='party_name' ordinal='1' />
+            <column datatype='integer' name='seats' ordinal='2' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[dominant_party_state.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AU&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>state</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[state]</local-name>
+            <parent-name>[dominant_party_state.csv]</parent-name>
+            <remote-alias>state</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[dominant_party_state.csv_F32F21EDF4DC4CB2BEE9E42B2036E8B6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>party_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[party_name]</local-name>
+            <parent-name>[dominant_party_state.csv]</parent-name>
+            <remote-alias>party_name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[dominant_party_state.csv_F32F21EDF4DC4CB2BEE9E42B2036E8B6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>seats</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[seats]</local-name>
+            <parent-name>[dominant_party_state.csv]</parent-name>
+            <remote-alias>seats</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dominant_party_state.csv_F32F21EDF4DC4CB2BEE9E42B2036E8B6]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='dominant_party_state.csv' datatype='table' name='[__tableau_internal_object_id__].[dominant_party_state.csv_F32F21EDF4DC4CB2BEE9E42B2036E8B6]' role='measure' type='quantitative' />
+      <column caption='Party Name' datatype='string' name='[party_name]' role='dimension' type='nominal' />
+      <column caption='Seats' datatype='integer' name='[seats]' role='measure' type='quantitative' />
+      <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column-instance column='[party_name]' derivation='None' name='[none:party_name:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/yoga/AppData/Local/Temp/TableauTemp/#TableauTemp_0abbugi0o7vkvw1gwljg514ypvdo.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='04/20/2026 12:47:01 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>state</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[state]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>state</remote-alias>
+              <ordinal>0</ordinal>
+              <family>dominant_party_state.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[dominant_party_state.csv_F32F21EDF4DC4CB2BEE9E42B2036E8B6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>party_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[party_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>party_name</remote-alias>
+              <ordinal>1</ordinal>
+              <family>dominant_party_state.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[dominant_party_state.csv_F32F21EDF4DC4CB2BEE9E42B2036E8B6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>seats</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[seats]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>seats</remote-alias>
+              <ordinal>2</ordinal>
+              <family>dominant_party_state.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dominant_party_state.csv_F32F21EDF4DC4CB2BEE9E42B2036E8B6]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:party_name:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Liberal National Party of Queensland&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Australian Labor Party&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Australia&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='dominant_party_state.csv' id='dominant_party_state.csv_F32F21EDF4DC4CB2BEE9E42B2036E8B6'>
+            <properties context=''>
+              <relation connection='textscan.0t4fj5u0fjjans1e0scza0r1f1xw' name='dominant_party_state.csv' table='[dominant_party_state#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+                  <column datatype='string' name='state' ordinal='0' />
+                  <column datatype='string' name='party_name' ordinal='1' />
+                  <column datatype='integer' name='seats' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='Dominant Party Per State'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dominant_party_state' name='federated.1j5b6zm1nav7vh110hzsr1dew07s' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1j5b6zm1nav7vh110hzsr1dew07s'>
+            <column-instance column='[party_name]' derivation='None' name='[none:party_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[state]' derivation='None' name='[none:state:nk]' pivot='key' type='nominal' />
+            <column caption='Party Name' datatype='string' name='[party_name]' role='dimension' type='nominal' />
+            <column caption='Seats' datatype='integer' name='[seats]' role='measure' type='quantitative' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[seats]' derivation='Sum' name='[sum:seats:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1j5b6zm1nav7vh110hzsr1dew07s].[none:state:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1j5b6zm1nav7vh110hzsr1dew07s].[sum:seats:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1j5b6zm1nav7vh110hzsr1dew07s].[none:party_name:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1j5b6zm1nav7vh110hzsr1dew07s].[none:state:nk]</rows>
+        <cols>[federated.1j5b6zm1nav7vh110hzsr1dew07s].[sum:seats:qk]</cols>
+      </table>
+      <simple-id uuid='{20585788-E3FC-46F1-8DB3-C1C2B5505F99}' />
+    </worksheet>
+    <worksheet name='Dominant Party Per State Map'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dominant_party_state' name='federated.1j5b6zm1nav7vh110hzsr1dew07s' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.1j5b6zm1nav7vh110hzsr1dew07s'>
+            <column-instance column='[party_name]' derivation='None' name='[none:party_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[state]' derivation='None' name='[none:state:nk]' pivot='key' type='nominal' />
+            <column caption='Party Name' datatype='string' name='[party_name]' role='dimension' type='nominal' />
+            <column caption='Seats' datatype='integer' name='[seats]' role='measure' type='quantitative' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[seats]' derivation='Sum' name='[sum:seats:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1j5b6zm1nav7vh110hzsr1dew07s].[Longitude (generated)]' field-type='quantitative' max='20802093.739580937' min='10205137.878867138' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.1j5b6zm1nav7vh110hzsr1dew07s].[Latitude (generated)]' field-type='quantitative' max='-499061.62643560779' min='-6271020.3805661509' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map-layer'>
+            <format attr='enabled' id='b01002_001e' value='false' />
+            <format attr='enabled' id='b01002_002e' value='false' />
+            <format attr='enabled' id='b01002_003e' value='false' />
+            <format attr='enabled' id='dp02_0001e' value='false' />
+            <format attr='enabled' id='dp02_0015e' value='false' />
+            <format attr='enabled' id='dp03_0027e_plus_dp03_0029e' value='false' />
+            <format attr='enabled' id='dp03_0028e' value='false' />
+            <format attr='enabled' id='dp03_0030e_plus_dp03_0031e' value='false' />
+            <format attr='enabled' id='dp03_0062e' value='false' />
+            <format attr='enabled' id='dp03_0088e' value='false' />
+            <format attr='enabled' id='dp04_0001e' value='false' />
+            <format attr='enabled' id='dp04_0046e' value='false' />
+            <format attr='enabled' id='dp04_0047e' value='false' />
+            <format attr='enabled' id='dp04_0089e' value='false' />
+            <format attr='enabled' id='dp05_0001e' value='false' />
+            <format attr='enabled' id='dp05_0002e_div_dp05_0003e' value='false' />
+            <format attr='enabled' id='dp05_0032e' value='false' />
+            <format attr='enabled' id='dp05_0033e' value='false' />
+            <format attr='enabled' id='dp05_0034e' value='false' />
+            <format attr='enabled' id='dp05_0039e' value='false' />
+            <format attr='enabled' id='dp05_0047e' value='false' />
+            <format attr='enabled' id='dp05_0053e' value='false' />
+            <format attr='enabled' id='dp05_0066e' value='false' />
+            <format attr='enabled' id='dp05_0077e' value='false' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0' />
+            <format attr='map-style' value='light' />
+          </style-rule>
+          <style-rule element='map-data-layer'>
+            <format attr='palette' value='tableau-map-blue-green-light' />
+            <format attr='geo-area-type' value='State' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Multipolygon' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.1j5b6zm1nav7vh110hzsr1dew07s].[none:party_name:nk]' />
+              <text column='[federated.1j5b6zm1nav7vh110hzsr1dew07s].[sum:seats:qk]' />
+              <lod column='[federated.1j5b6zm1nav7vh110hzsr1dew07s].[none:state:nk]' />
+              <geometry column='[federated.1j5b6zm1nav7vh110hzsr1dew07s].[Geometry (generated)]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#000000' fontname='Courier New'><![CDATA[State: <[federated.1j5b6zm1nav7vh110hzsr1dew07s].[none:state:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#000000' fontname='Courier New'><![CDATA[Dominant Party: <[federated.1j5b6zm1nav7vh110hzsr1dew07s].[none:party_name:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#000000' fontname='Courier New'><![CDATA[Seats Won: <[federated.1j5b6zm1nav7vh110hzsr1dew07s].[sum:seats:qk]>]]></run>
+                <run>Æ&#10;</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontname='Tableau Bold' fontsize='12'>&lt;</run>
+                <run fontname='Tableau Bold' fontsize='12'>[federated.1j5b6zm1nav7vh110hzsr1dew07s].[sum:seats:qk]</run>
+                <run fontname='Tableau Bold' fontsize='12'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1.4832596778869629' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1j5b6zm1nav7vh110hzsr1dew07s].[Latitude (generated)]</rows>
+        <cols>[federated.1j5b6zm1nav7vh110hzsr1dew07s].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{2F586E1B-4B75-468F-80A3-80A987CEDB38}' />
+    </worksheet>
+    <worksheet name='Leading Party'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname='Tableau Bold' fontsize='12'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='election_results.csv+ (Multiple Connections)' name='federated.18q49xk0lq92st17pich6043qfim' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18q49xk0lq92st17pich6043qfim'>
+            <column caption='Leading Party' datatype='string' name='[Calculation_451767400290103296]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[party_name] +  (&quot; + STR([Seats]) + &quot;)' />
+            </column>
+            <column-instance column='[division_id]' derivation='Count' name='[cnt:division_id:qk]' pivot='key' type='quantitative' />
+            <column caption='Division Id' datatype='integer' name='[division_id]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_451767400290103296]' derivation='None' name='[none:Calculation_451767400290103296:nk]' pivot='key' type='nominal' />
+            <column-instance column='[party_name]' derivation='None' name='[none:party_name:nk]' pivot='key' type='nominal' />
+            <column caption='Party Name' datatype='string' name='[party_name]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18q49xk0lq92st17pich6043qfim].[none:Calculation_451767400290103296:nk]'>
+            <groupfilter count='1' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='COUNT([division_id])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:Calculation_451767400290103296:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.18q49xk0lq92st17pich6043qfim].[none:Calculation_451767400290103296:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run bold='true' indent='90'>&lt;</run>
+                <run bold='true' indent='90'>[federated.18q49xk0lq92st17pich6043qfim].[none:party_name:nk]</run>
+                <run bold='true' indent='90'>&gt;  With (&lt;</run>
+                <run bold='true' indent='90'>[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]</run>
+                <run bold='true' indent='90'>&gt;) Seats</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontalignment='0' fontname='Tableau Bold' fontsize='12'> (&lt;</run>
+                <run fontalignment='0' fontname='Tableau Bold' fontsize='12'>[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]</run>
+                <run fontalignment='0' fontname='Tableau Bold' fontsize='12'>&gt;) Seats</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.18q49xk0lq92st17pich6043qfim].[none:party_name:nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{36C78E50-532C-4CB6-9DDC-CFF2C7F895AE}' />
+    </worksheet>
+    <worksheet name='Leading Party (2)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname='Tableau Bold' fontsize='12'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='election_results.csv+ (Multiple Connections)' name='federated.18q49xk0lq92st17pich6043qfim' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18q49xk0lq92st17pich6043qfim'>
+            <column caption='Leading Party' datatype='string' name='[Calculation_451767400290103296]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[party_name] +  (&quot; + STR([Seats]) + &quot;)' />
+            </column>
+            <column-instance column='[division_id]' derivation='Count' name='[cnt:division_id:qk]' pivot='key' type='quantitative' />
+            <column caption='Division Id' datatype='integer' name='[division_id]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_451767400290103296]' derivation='None' name='[none:Calculation_451767400290103296:nk]' pivot='key' type='nominal' />
+            <column caption='Party Name' datatype='string' name='[party_name]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18q49xk0lq92st17pich6043qfim].[none:Calculation_451767400290103296:nk]'>
+            <groupfilter count='1' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='COUNT([division_id])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:Calculation_451767400290103296:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.18q49xk0lq92st17pich6043qfim].[none:Calculation_451767400290103296:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.18q49xk0lq92st17pich6043qfim].[none:Calculation_451767400290103296:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run bold='true' indent='90'>  With  </run>
+                <run bold='true' indent='90'>   Seats</run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.18q49xk0lq92st17pich6043qfim].[none:Calculation_451767400290103296:nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{8AAADE0A-694D-4288-9A8A-D6EE79E1C0EA}' />
+    </worksheet>
+    <worksheet name='Majority Status'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Tableau Bold' fontsize='12'>Government Status</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='election_results.csv+ (Multiple Connections)' name='federated.18q49xk0lq92st17pich6043qfim' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18q49xk0lq92st17pich6043qfim'>
+            <column caption='Majority Status' datatype='string' name='[Calculation_133982150322446336]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF { FIXED : COUNT([division_id]) } &gt;= 76 &#13;&#10;THEN &quot;Majority Government&quot;&#13;&#10;ELSE &quot;Hung Parliament&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Division Id' datatype='integer' name='[division_id]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_133982150322446336]' derivation='None' name='[none:Calculation_133982150322446336:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.18q49xk0lq92st17pich6043qfim].[none:Calculation_133982150322446336:nk]' />
+              <lod column='[federated.18q49xk0lq92st17pich6043qfim].[none:Calculation_133982150322446336:nk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run bold='true'>&lt;</run>
+                <run bold='true'>[federated.18q49xk0lq92st17pich6043qfim].[none:Calculation_133982150322446336:nk]</run>
+                <run bold='true'>&gt;</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontalignment='0' fontname='Tableau Bold' fontsize='10'>&lt;</run>
+                <run fontalignment='0' fontname='Tableau Bold' fontsize='10'>[federated.18q49xk0lq92st17pich6043qfim].[none:Calculation_133982150322446336:nk]</run>
+                <run fontalignment='0' fontname='Tableau Bold' fontsize='10'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{66E3B026-816B-4A30-9D46-ED0A9EB426E8}' />
+    </worksheet>
+    <worksheet name='Parties In Each States'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='election_results.csv+ (Multiple Connections)' name='federated.18q49xk0lq92st17pich6043qfim' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18q49xk0lq92st17pich6043qfim'>
+            <column caption='Max Seats in State' datatype='integer' name='[Calculation_234187242214739971]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='{ FIXED [state], [party_name] : COUNT([division_id]) }' />
+            </column>
+            <column caption='Rank in State' datatype='integer' name='[Calculation_234187242215018500]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='RANK_DENSE(SUM([Calculation_234187242214739971]))'>
+                <table-calc ordering-type='Rows' />
+              </calculation>
+            </column>
+            <column-instance column='[division_id]' derivation='Count' name='[cnt:division_id:qk]' pivot='key' type='quantitative' />
+            <column caption='Division Id' datatype='integer' name='[division_id]' role='dimension' type='ordinal' />
+            <column-instance column='[party_name (party_summary_clean.csv)]' derivation='None' name='[none:party_name (party_summary_clean.csv):nk]' pivot='key' type='nominal' />
+            <column-instance column='[state]' derivation='None' name='[none:state:nk]' pivot='key' type='nominal' />
+            <column caption='Party Name (Party Summary Clean.Csv)' datatype='string' name='[party_name (party_summary_clean.csv)]' role='dimension' type='nominal' />
+            <column caption='Party Name' datatype='string' name='[party_name]' role='dimension' type='nominal' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[Calculation_234187242215018500]' derivation='User' name='[usr:Calculation_234187242215018500:qk:5]' pivot='key' type='quantitative'>
+              <table-calc ordering-field='[federated.18q49xk0lq92st17pich6043qfim].[party_name (party_summary_clean.csv)]' ordering-type='Field' />
+            </column-instance>
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]'>
+            <groupfilter function='union' user:ui-domain='relevant' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Animal Justice Party&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Australian Christians&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Australian Citizens Party&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Australian Democrats&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Australian Labor Party&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Centre Alliance&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Country Liberal Party (NT)&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Family First Party Australia&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;FUSION | Planet Rescue | Whistleblower Protection | Innovation&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Gerard Rennick People First&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Health Environment Accountability Rights Transparency (HEART)&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Independent&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Indigenous - Aboriginal Party of Australia&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Katter&apos;s Australian Party (KAP)&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Legalise Cannabis Australia&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Liberal&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Liberal National Party of Queensland&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Libertarian Party&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Non Affiliated&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Pauline Hanson&apos;s One Nation&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Shooters, Fishers and Farmers Party&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Socialist Alliance&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;The Great Australian Party&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;The Greens&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;The Nationals&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Too close to attribute&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Trumpet of Patriots&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Victorian Socialists&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='quantitative' column='[federated.18q49xk0lq92st17pich6043qfim].[usr:Calculation_234187242215018500:qk:5]' included-values='in-range'>
+            <min>1</min>
+            <max>4</max>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.18q49xk0lq92st17pich6043qfim].[none:state:nk]' direction='DESC' measure-to-sort-by='[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]</column>
+            <column>[federated.18q49xk0lq92st17pich6043qfim].[usr:Calculation_234187242215018500:qk:5]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]' scope='cols' value='Number Of Seats' />
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run bold='true'><![CDATA[<[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]> ]]></run>
+                <run>Æ&#10;</run>
+                <run bold='true'><![CDATA[<[federated.18q49xk0lq92st17pich6043qfim].[none:state:nk]> ]]></run>
+                <run>Æ&#10;</run>
+                <run bold='true'><![CDATA[<[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]> Seats]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.18q49xk0lq92st17pich6043qfim].[none:state:nk] / [federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk])</rows>
+        <cols>[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]</cols>
+      </table>
+      <simple-id uuid='{6377DD44-DFBE-4BB2-95F5-9EA62BACB8B7}' />
+    </worksheet>
+    <worksheet name='Seat Change by Party (vs Last Election)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='election_results.csv+ (Multiple Connections)' name='federated.18q49xk0lq92st17pich6043qfim' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18q49xk0lq92st17pich6043qfim'>
+            <column caption='Seat Change' datatype='integer' name='[Calculation_234187242228523014]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([seats_won]) - SUM([last_election])' />
+            </column>
+            <column caption='Last Election' datatype='integer' name='[last_election]' role='measure' type='quantitative' />
+            <column-instance column='[party_name (party_summary_clean.csv)]' derivation='None' name='[none:party_name (party_summary_clean.csv):nk]' pivot='key' type='nominal' />
+            <column caption='Party Name (Party Summary Clean.Csv)' datatype='string' name='[party_name (party_summary_clean.csv)]' role='dimension' type='nominal' />
+            <column caption='Seats Won' datatype='integer' name='[seats_won]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_234187242228523014]' derivation='User' name='[usr:Calculation_234187242228523014:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]'>
+            <groupfilter count='5' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='[Calculation_234187242228523014]' function='order' user:ui-marker='order'>
+                <groupfilter expression='[Calculation_234187242228523014] &lt;&gt; 0' function='filter' user:ui-filter-by-field='true' user:ui-marker='filter-by'>
+                  <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Animal Justice Party&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Australian Christians&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Australian Citizens Party&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Australian Democrats&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Australian Labor Party&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Centre Alliance&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Country Liberal Party (NT)&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Family First Party Australia&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;FUSION | Planet Rescue | Whistleblower Protection | Innovation&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Gerard Rennick People First&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Health Environment Accountability Rights Transparency (HEART)&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Independent&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Indigenous - Aboriginal Party of Australia&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Katter&apos;s Australian Party (KAP)&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Legalise Cannabis Australia&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Liberal&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Liberal National Party of Queensland&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Libertarian Party&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Non Affiliated&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Pauline Hanson&apos;s One Nation&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Shooters, Fishers and Farmers Party&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Socialist Alliance&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;The Great Australian Party&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;The Greens&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;The Nationals&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Too close to attribute&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Trumpet of Patriots&quot;' />
+                    <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Victorian Socialists&quot;' />
+                  </groupfilter>
+                </groupfilter>
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <computed-sort column='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]' direction='DESC' using='[federated.18q49xk0lq92st17pich6043qfim].[usr:Calculation_234187242228523014:qk]' />
+          <slices>
+            <column>[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run bold='true'><![CDATA[<[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run bold='true'><![CDATA[<[federated.18q49xk0lq92st17pich6043qfim].[usr:Calculation_234187242228523014:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]</rows>
+        <cols>[federated.18q49xk0lq92st17pich6043qfim].[usr:Calculation_234187242228523014:qk]</cols>
+      </table>
+      <simple-id uuid='{EB8A8E1D-D0A7-4A8B-81F0-D5CC021FD36B}' />
+    </worksheet>
+    <worksheet name='Seat Share'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='election_results.csv+ (Multiple Connections)' name='federated.18q49xk0lq92st17pich6043qfim' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18q49xk0lq92st17pich6043qfim'>
+            <column caption='Division Id' datatype='integer' name='[division_id]' role='dimension' type='ordinal' />
+            <column-instance column='[party_name]' derivation='None' name='[none:party_name:nk]' pivot='key' type='nominal' />
+            <column caption='Party Name' datatype='string' name='[party_name]' role='dimension' type='nominal' />
+            <column-instance column='[division_id]' derivation='Count' name='[pcto:cnt:division_id:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Columns' type='PctTotal' />
+            </column-instance>
+          </datasource-dependencies>
+          <manual-sort column='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Australian Labor Party&quot;</bucket>
+              <bucket>&quot;Liberal&quot;</bucket>
+              <bucket>&quot;Liberal National Party of Queensland&quot;</bucket>
+              <bucket>&quot;Independent&quot;</bucket>
+              <bucket>&quot;The Nationals&quot;</bucket>
+              <bucket>&quot;The Greens&quot;</bucket>
+              <bucket>&quot;Katter&apos;s Australian Party (KAP)&quot;</bucket>
+              <bucket>&quot;Centre Alliance&quot;</bucket>
+              <bucket>%all%</bucket>
+            </dictionary>
+          </manual-sort>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.18q49xk0lq92st17pich6043qfim].[pcto:cnt:division_id:qk]' scope='cols' value='% of Total Seats' />
+            <encoding attr='space' class='0' field='[federated.18q49xk0lq92st17pich6043qfim].[pcto:cnt:division_id:qk]' field-type='quantitative' max='0.71451058823529423' min='0.0' range-type='fixed' scope='cols' type='space' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.18q49xk0lq92st17pich6043qfim].[pcto:cnt:division_id:qk]' value='p0.0%' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name:nk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run bold='true'><![CDATA[<[federated.18q49xk0lq92st17pich6043qfim].[none:party_name:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>Percentage : </run>
+                <run bold='true'><![CDATA[<[federated.18q49xk0lq92st17pich6043qfim].[pcto:cnt:division_id:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='false' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.18q49xk0lq92st17pich6043qfim].[none:party_name:nk]</rows>
+        <cols>[federated.18q49xk0lq92st17pich6043qfim].[pcto:cnt:division_id:qk]</cols>
+      </table>
+      <simple-id uuid='{2F8D3C26-9945-4A1B-84B7-0221E6D46954}' />
+    </worksheet>
+    <worksheet name='Seat Share (2)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='election_results.csv+ (Multiple Connections)' name='federated.18q49xk0lq92st17pich6043qfim' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.18q49xk0lq92st17pich6043qfim'>
+            <column caption='Division Id' datatype='integer' name='[division_id]' role='dimension' type='ordinal' />
+            <column-instance column='[party_name]' derivation='None' name='[none:party_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[state]' derivation='None' name='[none:state:nk]' pivot='key' type='nominal' />
+            <column caption='Party Name' datatype='string' name='[party_name]' role='dimension' type='nominal' />
+            <column-instance column='[division_id]' derivation='Count' name='[pcto:cnt:division_id:qk:4]' pivot='key' type='quantitative'>
+              <table-calc ordering-field='[federated.18q49xk0lq92st17pich6043qfim].[state]' ordering-type='Field' type='PctTotal' />
+            </column-instance>
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Multipolygon' />
+            <encodings>
+              <color column='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name:nk]' />
+              <text column='[federated.18q49xk0lq92st17pich6043qfim].[pcto:cnt:division_id:qk:4]' />
+              <lod column='[federated.18q49xk0lq92st17pich6043qfim].[none:state:nk]' />
+              <geometry column='[federated.18q49xk0lq92st17pich6043qfim].[Geometry (generated)]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.18q49xk0lq92st17pich6043qfim].[Latitude (generated)]</rows>
+        <cols>[federated.18q49xk0lq92st17pich6043qfim].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{BCE64304-484B-4723-8AB4-C4766D038B8D}' />
+    </worksheet>
+    <worksheet name='Seats by Party'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='election_results.csv+ (Multiple Connections)' name='federated.18q49xk0lq92st17pich6043qfim' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18q49xk0lq92st17pich6043qfim'>
+            <column-instance column='[division_id]' derivation='Count' name='[cnt:division_id:qk]' pivot='key' type='quantitative' />
+            <column caption='Division Id' datatype='integer' name='[division_id]' role='dimension' type='ordinal' />
+            <column-instance column='[party_name (party_summary_clean.csv)]' derivation='None' name='[none:party_name (party_summary_clean.csv):nk]' pivot='key' type='nominal' />
+            <column-instance column='[party_name]' derivation='None' name='[none:party_name:nk]' pivot='key' type='nominal' />
+            <column caption='Party Name (Party Summary Clean.Csv)' datatype='string' name='[party_name (party_summary_clean.csv)]' role='dimension' type='nominal' />
+            <column caption='Party Name' datatype='string' name='[party_name]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name:nk]'>
+            <groupfilter count='8' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='COUNT([division_id])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:party_name:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.18q49xk0lq92st17pich6043qfim].[none:party_name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]' field-type='quantitative' major-origin='0' major-show='false' major-spacing='100' max='95' min='0' range-type='fixed' scope='cols' type='space' />
+            <format attr='title' class='0' field='[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]' scope='cols' value='Number Of Seats' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run bold='true'><![CDATA[<[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>Seats Won : </run>
+                <run bold='true'><![CDATA[<[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='auto' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]</rows>
+        <cols>[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]</cols>
+      </table>
+      <simple-id uuid='{E78189F1-5CAD-40F9-9E82-0D9DBA940C6A}' />
+    </worksheet>
+    <worksheet name='Seats by State '>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='election_results.csv+ (Multiple Connections)' name='federated.18q49xk0lq92st17pich6043qfim' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18q49xk0lq92st17pich6043qfim'>
+            <column-instance column='[division_id]' derivation='Count' name='[cnt:division_id:qk]' pivot='key' type='quantitative' />
+            <column caption='Division Id' datatype='integer' name='[division_id]' role='dimension' type='ordinal' />
+            <column-instance column='[party_name (party_summary_clean.csv)]' derivation='None' name='[none:party_name (party_summary_clean.csv):nk]' pivot='key' type='nominal' />
+            <column-instance column='[state]' derivation='None' name='[none:state:nk]' pivot='key' type='nominal' />
+            <column caption='Party Name (Party Summary Clean.Csv)' datatype='string' name='[party_name (party_summary_clean.csv)]' role='dimension' type='nominal' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]'>
+            <groupfilter function='union' user:ui-domain='relevant' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Animal Justice Party&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Australian Christians&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Australian Citizens Party&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Australian Democrats&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Australian Labor Party&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Centre Alliance&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Country Liberal Party (NT)&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Family First Party Australia&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;FUSION | Planet Rescue | Whistleblower Protection | Innovation&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Gerard Rennick People First&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Health Environment Accountability Rights Transparency (HEART)&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Independent&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Indigenous - Aboriginal Party of Australia&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Katter&apos;s Australian Party (KAP)&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Legalise Cannabis Australia&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Liberal&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Liberal National Party of Queensland&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Libertarian Party&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Non Affiliated&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Pauline Hanson&apos;s One Nation&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Shooters, Fishers and Farmers Party&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Socialist Alliance&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;The Great Australian Party&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;The Greens&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;The Nationals&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Too close to attribute&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Trumpet of Patriots&quot;' />
+              <groupfilter function='member' level='[none:party_name (party_summary_clean.csv):nk]' member='&quot;Victorian Socialists&quot;' />
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.18q49xk0lq92st17pich6043qfim].[none:state:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]' scope='cols' value='Number Of Seats' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.18q49xk0lq92st17pich6043qfim].[none:state:nk]</rows>
+        <cols>[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]</cols>
+      </table>
+      <simple-id uuid='{897F6C73-0361-486B-85CE-140E600C2384}' />
+    </worksheet>
+    <worksheet name='Total Seats'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname='Tableau Bold' fontsize='12'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='election_results.csv+ (Multiple Connections)' name='federated.18q49xk0lq92st17pich6043qfim' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18q49xk0lq92st17pich6043qfim'>
+            <column-instance column='[division_id]' derivation='Count' name='[cnt:division_id:qk]' pivot='key' type='quantitative' />
+            <column caption='Division Id' datatype='integer' name='[division_id]' role='dimension' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run bold='true'>&lt;</run>
+                <run bold='true'>[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]</run>
+                <run bold='true'>&gt; Seats</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontalignment='0' fontname='Tableau Bold' fontsize='12'>&lt;</run>
+                <run fontalignment='0' fontname='Tableau Bold' fontsize='12'>[federated.18q49xk0lq92st17pich6043qfim].[cnt:division_id:qk]</run>
+                <run fontalignment='0' fontname='Tableau Bold' fontsize='12'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{AFE91FBB-85B0-4717-9C31-67FFDC775F1D}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='2025 Australian Federal Election — Results Overview'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontname='Tableau Bold' fontsize='20'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size sizing-mode='automatic' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98358' id='33' param='horz' type-v2='layout-flow' w='99166' x='417' y='821'>
+            <zone h='98358' id='25' type-v2='layout-basic' w='99166' x='417' y='821'>
+              <zone h='18325' id='13' param='vert' type-v2='layout-flow' w='99166' x='417' y='821'>
+                <zone h='6365' id='15' type-v2='title' w='99166' x='417' y='821'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='11960' id='17' param='horz' type-v2='layout-flow' w='99166' x='417' y='7186'>
+                  <zone h='11960' id='18' name='Total Seats' w='30276' x='417' y='7186'>
+                    <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='11960' id='19' name='Leading Party' w='38614' x='30693' y='7186'>
+                    <layout-cache cell-count-w='1' non-cell-size-w='160' type-h='cell' type-w='cell' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='11960' id='20' name='Majority Status' w='30276' x='69307' y='7186'>
+                    <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+              <zone h='72801' id='16' param='vert' type-v2='layout-flow' w='99166' x='417' y='26378'>
+                <zone fixed-size='341' h='35010' id='21' is-fixed='true' param='horz' type-v2='layout-flow' w='99166' x='417' y='26378'>
+                  <zone h='35010' id='23' layout-strategy-id='distribute-evenly' param='horz' type-v2='layout-flow' w='99166' x='417' y='26378'>
+                    <zone h='35010' id='24' name='Seats by Party' w='49609' x='417' y='26386'>
+                      <layout-cache cell-count-h='8' minwidth='260' non-cell-size-h='148' type-h='cell' type-w='scalable' />
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='none' />
+                        <format attr='border-width' value='0' />
+                        <format attr='margin' value='4' />
+                      </zone-style>
+                    </zone>
+                    <zone h='35010' id='29' name='Seat Share' w='49557' x='50026' y='26386'>
+                      <layout-cache cell-count-h='8' minwidth='260' non-cell-size-h='148' type-h='cell' type-w='scalable' />
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='none' />
+                        <format attr='border-width' value='0' />
+                        <format attr='margin' value='4' />
+                      </zone-style>
+                    </zone>
+                  </zone>
+                </zone>
+                <zone h='37790' id='30' layout-strategy-id='distribute-evenly' param='horz' type-v2='layout-flow' w='99166' x='417' y='61388'>
+                  <zone h='37783' id='31' name='Dominant Party Per State Map' w='49609' x='417' y='61396'>
+                    <layout-cache minheight='258' minwidth='202' type-h='scalable' type-w='scalable' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='37783' id='35' name='Seat Change by Party (vs Last Election)' w='49557' x='50026' y='61396'>
+                    <layout-cache minwidth='260' type-h='cell' type-w='scalable' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+              <zone h='7232' id='40' param='horz' type-v2='layout-flow' w='49648' x='49935' y='19146' />
+              <zone forceUpdate='true' h='7232' id='41' type-v2='text' w='49518' x='417' y='19146'>
+                <formatted-text>
+                  <run fontcolor='#606b76' fontname='Tableau Medium' fontsize='8'>Labor secured 94 of 150 seats, forming a majority government.</run>
+                  <run>Æ&#10;</run>
+                  <run fontcolor='#606b76' fontname='Tableau Medium' fontsize='8'>The party dominated most states, with the Liberal National Party leading only in Queensland.</run>
+                </formatted-text>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run fontalignment='1' fontname='Tableau Bold' fontsize='20'>&lt;Sheet Name&gt;</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1400' minheight='1400' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='45' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97856' id='44' param='vert' type-v2='layout-flow' w='99002' x='499' y='1072'>
+                <zone h='8311' id='15' type-v2='title' w='99002' x='499' y='1072'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='71' h='9922' id='18' is-fixed='true' name='Total Seats' w='29675' x='499' y='9383'>
+                  <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='71' h='9922' id='19' is-fixed='true' name='Leading Party' w='39650' x='30174' y='9383'>
+                  <layout-cache cell-count-w='1' non-cell-size-w='160' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='71' h='9922' id='20' is-fixed='true' name='Majority Status' w='29675' x='69824' y='9383'>
+                  <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='7195' id='41' type-v2='text' w='49438' x='499' y='19305'>
+                  <formatted-text>
+                    <run fontcolor='#606b76' fontname='Tableau Medium' fontsize='8'>Labor secured 94 of 150 seats, forming a majority government.</run>
+                    <run>Æ&#10;</run>
+                    <run fontcolor='#606b76' fontname='Tableau Medium' fontsize='8'>The party dominated most states, with the Liberal National Party leading only in Queensland.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='45710' id='24' is-fixed='true' name='Seats by Party' w='49501' x='499' y='26542'>
+                  <layout-cache cell-count-h='8' minwidth='260' non-cell-size-h='148' type-h='cell' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='45710' id='29' is-fixed='true' name='Seat Share' w='49501' x='50000' y='26542'>
+                  <layout-cache cell-count-h='8' minwidth='260' non-cell-size-h='148' type-h='cell' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='205' h='26676' id='31' is-fixed='true' name='Dominant Party Per State Map' w='49501' x='499' y='72252'>
+                  <layout-cache minheight='258' minwidth='202' type-h='scalable' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='205' h='26676' id='35' is-fixed='true' name='Seat Change by Party (vs Last Election)' w='49501' x='50000' y='72252'>
+                  <layout-cache minwidth='260' type-h='cell' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{04AF15EC-81ED-484D-9A55-308F430F2142}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='75'>
+    <window class='worksheet' name='Seats by Party'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{2EEBA3CF-D43A-4116-8E2A-BEB5D93E9EAD}' />
+    </window>
+    <window class='worksheet' name='Total Seats'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{88903F98-EF48-4ED1-8AE4-6AA198DC216A}' />
+    </window>
+    <window class='worksheet' name='Leading Party'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{DCCC5B9A-155D-43D7-B3C5-C05EE3AE3A7A}' />
+    </window>
+    <window class='worksheet' name='Leading Party (2)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{C2DF8950-08ED-470E-9025-435DBC98054C}' />
+    </window>
+    <window class='worksheet' name='Majority Status'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{20E12E23-535B-4D71-B999-07B02EAA2A0A}' />
+    </window>
+    <window class='worksheet' name='Seats by State '>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{C8DD5910-143C-46BD-8C98-F11AF922E3A1}' />
+    </window>
+    <window class='worksheet' name='Parties In Each States'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{8DE7CFCA-3F13-4AAF-A9D0-B53DA294B4EB}' />
+    </window>
+    <window class='worksheet' name='Dominant Party Per State'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1j5b6zm1nav7vh110hzsr1dew07s].[none:party_name:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{C29D2C82-44A9-4C93-A9DE-935AC4DBCEC3}' />
+    </window>
+    <window class='worksheet' name='Dominant Party Per State Map'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1j5b6zm1nav7vh110hzsr1dew07s].[none:party_name:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{397499D1-DC68-48C7-AF6F-968E7B2B6104}' />
+    </window>
+    <window class='worksheet' name='Seat Share'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{8ED3ABFC-4E66-4EFC-BCE1-132939763A1F}' />
+    </window>
+    <window class='worksheet' name='Seat Share (2)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='3' param='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{A1FF8F5D-31C9-4BAC-B21F-322A49FEDC67}' />
+    </window>
+    <window class='worksheet' name='Seat Change by Party (vs Last Election)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='2' param='[federated.18q49xk0lq92st17pich6043qfim].[none:party_name (party_summary_clean.csv):nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{DACD11AF-E310-4E72-8FE9-D1FB2B04EF99}' />
+    </window>
+    <window class='dashboard' maximized='true' name='2025 Australian Federal Election — Results Overview'>
+      <viewpoints>
+        <viewpoint name='Dominant Party Per State Map'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Leading Party'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Majority Status'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Seat Change by Party (vs Last Election)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Seat Share'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Seats by Party'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Total Seats'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='41' />
+      <simple-id uuid='{7CD7BE04-1AB3-45F0-B907-9265D5F3BA9D}' />
+    </window>
+  </windows>
+</workbook>
